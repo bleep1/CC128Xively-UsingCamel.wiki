@@ -1,7 +1,7 @@
 Welcome to the CC128Xively-UsingCamel wiki!
 
-``
-``       +---+----+                                        
+____      
+         +---+----+                                        
 ``       | Envi   |                                        
 ``       |        |                                        
 ``       +---+----+                                        
@@ -26,5 +26,5 @@ Welcome to the CC128Xively-UsingCamel wiki!
 ``                               +---------------+     
 
 
-
+____
 
