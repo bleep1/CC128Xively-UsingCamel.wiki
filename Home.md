@@ -1,6 +1,6 @@
 Welcome to the CC128Xively-UsingCamel wiki!
 
-d
+`
        +---+----+                                        
        | Envi   |                                        
        |        |                                        
@@ -24,7 +24,7 @@ d
                                | Xively Site   |     
                                |               |     
                                +---------------+     
-
+`
 
 
 
